@@ -21,6 +21,27 @@ Web application for collaborative task effort estimation using Planning Poker.
 
 ## 🚀 Projects
 
+### 📌 [ZOOZoo — Zoo Management System](https://github.com/GenerationYOO/ZOOZoo)
+
+Backend application for zoo management, handling animals, zones, visitors, tickets and business operations.
+
+**My role:** Backend Developer
+
+**Key Features:**
+- Animal and zoo zone management.
+- Visitor access control and ticket validation.
+- Animal interaction and feeding business rules.
+- Extensible policies and pricing strategies.
+
+**Architecture:** Clean Architecture / DDD
+
+**Tech Stack:**
+- C#
+- ASP.NET Core Web API
+- Entity Framework Core
+- PostgreSQL
+- NUnit
+
 ### 📌 [TaskFlow](https://github.com/3Zenyl3/TaskFlow)
 
 Team task management system designed for small teams.
